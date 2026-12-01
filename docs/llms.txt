@@ -2,6 +2,7 @@
 
 A prompt builds a public page with three SharePoint files, and a download when a status changes.
 
+Live demo: https://app.noca.ai/s/hg8Io2b
 Product: https://noca.ai/integrations/sharepoint/
 Source: https://github.com/diom-noca/sharepoint-demo
 Organization: https://noca.ai/llms.txt

@@ -6,7 +6,7 @@ The [SharePoint integration](https://noca.ai/integrations/sharepoint/) connects 
 
 The page is laid out like the product and filled with mock records for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Changing a status downloads an updated record.
 
-There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
+[Open the live SharePoint demo](https://app.noca.ai/s/hg8Io2b).
 
 ## Flow
 
@@ -18,9 +18,9 @@ flowchart LR
 
 ## Quick start
 
-1. Read the prompt below.
-2. Paste it into Noca and publish the page.
-3. Change one status and download the record.
+1. [Open the live demo](https://app.noca.ai/s/hg8Io2b).
+2. Change a file status and download the updated record.
+3. To rebuild the demo, paste the prompt below into Noca.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=sharepoint-demo).
 
 ## The exact prompt
@@ -31,13 +31,13 @@ Create a public page that looks like a SharePoint document library named Vendor 
 
 ## How it works
 
-The prompt asks for the file list, not a live connection. Noca builds the page from the fictional records. This repository stores the prompt and the product links. It does not call the SharePoint API. A real SharePoint connection can replace the records after the page works. When you publish the view URL, that link becomes the live demo.
+The prompt asks for the file list, not a live connection. Noca builds the page from the fictional records. This repository stores the prompt and the product links. It does not call the SharePoint API. A real SharePoint connection can replace the records after the page works.
 
 ## FAQ
 
 ### Where is the live demo?
 
-A public view URL is added here after the file page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+Open the live SharePoint demo at https://app.noca.ai/s/hg8Io2b. It shows fictional files and does not connect to a live SharePoint account.
 
 ### Does this demo connect to a live SharePoint account?
 

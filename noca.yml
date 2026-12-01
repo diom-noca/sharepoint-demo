@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/sharepoint-demo/
 one_liner: A prompt builds a public page with three SharePoint files, and a download when a status changes.
 product: SharePoint Integration
 product_url: https://noca.ai/integrations/sharepoint/
-demo_url:
+demo_url: https://app.noca.ai/s/hg8Io2b
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=sharepoint-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=sharepoint-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the file page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live SharePoint demo at https://app.noca.ai/s/hg8Io2b. It shows fictional files and does not connect to a live SharePoint account.
   - q: Does this demo connect to a live SharePoint account?
     a: No. It uses three fictional files so the demo does not need a paid SharePoint account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a status changes?
